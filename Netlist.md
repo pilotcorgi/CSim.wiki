@@ -3,10 +3,6 @@ CSim was developed to facilitate simulation tasks for an enumeration process. Si
 **Netlist syntax is case sensitive.**
 
 # Netlist components
-## Transistor
-```
-M<4-digit transistor id> <diffusion node> <gate node> <diffusion node> <body node> <transistor type>
-```
 ## Circuit nodes
 Node type | Node syntax | Example
 --- | --- | ---
@@ -16,13 +12,26 @@ internal node | N\<4-digit node number> | N0001
 primary input | IN\<3-digit input number> | IN001
 primary output | OUT\<2-digit output number> | OUT01
 
+## Transistors
+```
+M<4-digit transistor id> <diffusion node> <gate node> <diffusion node> <body node> <transistor type>
+```
+### Transistor types
+
+- P-type transistor: `PMOS`
+- N-type transistor: `NMOS`
+
+### Example
+```
+M0001 VDD IN001 OUT01 VDD PMOS
+```
 ## Comments
 Comments are supported in the following two ways.
 
 - line comment: Anyline starts with an `*` is ignored
 - end of line comment: Any statement after the **first** `;` is ignored
 
-## Example
+## Example netlist
 
 The following netlist describes a CMOS invertor
 
