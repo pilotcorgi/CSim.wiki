@@ -8,8 +8,6 @@ For a conventional switch-level simulator, the value set would contain two value
 - [5-value system](#5_value)
 - [7-value system](#7_value)
 
-[value_circuit]: http://128.125.225.145/value_circuit.png
-
 <a name="3_value"></a>
 ### 3-value system `0, 1, and U`
 
@@ -41,9 +39,9 @@ Z | [0, VDD]
 
 The following figure shows value at node Z given value of X and Y when both transistors are conducting.
 
-<img src="http://128.125.225.145/value_circuit.png" alt="value system circuit" style="width: 300px;"/>
+<img src="http://128.125.225.145/value_circuit.png" alt="value system circuit" width="300"/>
 
-<img src="http://128.125.225.145/value_5.png" alt="value system circuit" style="width: 300px;"/>
+<img src="http://128.125.225.145/value_5.png" alt="value system circuit" width="300"/>
 
 `R` and `Z` do not affect the accuracy of the simulator, because when SPICE simulator generates either logic 0 or logic 1, it will still be consistent with `R` and `Z`.
 
@@ -66,6 +64,6 @@ Z | [0, VDD]
 
 The following figure shows value at node Z given value of X and Y when both transistors are conducting.
 
-<img src="http://128.125.225.145/value_circuit.png" alt="value system circuit" style="width: 300px;"/>
+<img src="http://128.125.225.145/value_circuit.png" alt="value system circuit" width="300"/>
 
-<img src="http://128.125.225.145/value_7.png" alt="value system circuit" style="width: 300px;"/>
+<img src="http://128.125.225.145/value_7.png" alt="7-value system" width="300"/>
